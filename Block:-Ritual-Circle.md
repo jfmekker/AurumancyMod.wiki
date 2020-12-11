@@ -18,14 +18,13 @@ Each tier has these listed:
 
 As well, each tier shows a table of pillar materials and tops for different Circle Power values.
 
-## Overworld Tier
+### Overworld Tier
 **Base:** Stone Bricks  
 **Pillar:** Coal Block  
 **Height:** 2  
 **Size:** 7x7  
 
-### Pillar Materials
-| Power | Material | Top |  
+| Power | Pillar Material | Pillar Top |  
 |---|---|---|  
 |0|Any FenceBlock|Air|  
 |1|-|Campfire|  
@@ -33,14 +32,13 @@ As well, each tier shows a table of pillar materials and tops for different Circ
 |3|-|Emerald Block|  
 |4|Obsidian|Enchanting Table|  
 
-## Nether Tier
+### Nether Tier
 **Base:** Nether Bricks  
 **Pillar:** Soul Sand  
 **Height:** 4  
 **Size:** 13x13  
 
-### Pillar Materials
-| Power | Material | Top |  
+| Power | Pillar Material | Pillar Top |  
 |---|---|---|  
 |0|Netherack|Air|  
 |1|-|Fire|  
@@ -54,8 +52,7 @@ As well, each tier shows a table of pillar materials and tops for different Circ
 **Height:** 6  
 **Size:** 19x19  
 
-### Pillar Materials
-| Power | Material | Top |  
+| Power | Pillar Material | Pillar Top |  
 |---|---|---|  
 |0|End Stone|Air|  
 |1|-|Diamond Block|  
