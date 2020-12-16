@@ -29,8 +29,8 @@ As well, each tier shows a table of pillar materials and tops for different Circ
 |0 OP|Any FenceBlock|Air|  
 |1 OP|-|Campfire|  
 |2 OP|Iron Block|Lapis Block|  
-|3 OP|-|Emerald Block|  
-|4 OP|Obsidian|Enchanting Table|  
+|5 OP|-|Emerald Block|  
+|10 OP|Obsidian|Enchanting Table|  
 
 ### Nether Tier
 **Base:** Nether Bricks  
@@ -43,8 +43,8 @@ As well, each tier shows a table of pillar materials and tops for different Circ
 |0 NP|Netherack|Air|  
 |1 NP|-|Fire|  
 |2 NP|Quartz Block|Glowstone|  
-|3 NP|-|Brewing Stand|  
-|4 NP|Prismarine Bricks|Beacon|  
+|5 NP|-|Brewing Stand|  
+|10 NP|Prismarine Bricks|Beacon|  
 
 ## End Tier
 **Base:** End Stone Bricks  
@@ -57,5 +57,5 @@ As well, each tier shows a table of pillar materials and tops for different Circ
 |0 EP|End Stone|Air|  
 |1 EP|-|Diamond Block|  
 |2 EP|Purpur Pillar|End Rod|  
-|3 EP|-|Shulker Box|  
-|4 EP|Shulker Box|Dragon Head|  
+|5 EP|-|Shulker Box|  
+|10 EP|Shulker Box|Dragon Head|  
