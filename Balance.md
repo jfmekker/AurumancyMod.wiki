@@ -13,3 +13,15 @@ Aurumancy tries to balance itself with Vanilla as seamlessly as possible. This r
 Mana is experience points, experience points are mana. Within the Aurumancy mod, the two are interchangeable. The goal of this is to fit in with Vanilla's enchanting table and anvil mechanics.
 
 As the name is "Aurumancy" (Aurum means gold in latin), gold is associated with mana. The current ratio is 1 gold nugget = 1 experience point = 1 mana.
+
+## Ages
+
+Another element that Aurumancy is balance around is the concept of "ages" of play. Ages are delimited by certain accomplishments within the game or what can be accomplished at a certain point. For example, the Iron age is anything that can be accomplished once the player has iron but before they get diamonds. Things in the mod can be restricted to these ages either by the materials needed to conduct a particular ritual or by the materials needed to construct a powerful enough Ritual Circle. Below is a list of ages.
+
+* **Stone Age:** First age, before finding or refining iron.
+* **Iron Age:** After getting iron but before finding diamonds.
+* **Diamond Age:** After finding diamonds but before going to the Nether.
+* **Nether Age:** After going to the Nether but before finding a Fortress.
+* **Wither Age:** After finding a Nether Fortress but before going to the End.
+* **Dragon Age:** After fighting the Ender Dragon but before finding an End City.
+* **Final Age:** After finding an End City, last age.
