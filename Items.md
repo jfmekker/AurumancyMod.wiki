@@ -9,7 +9,7 @@ Each item listed here has a "use cost" in mana, a "use type", and a "cooldown" i
 
 # Wand of Storms
 _Use cost:_ 5  
-_Use type:_ Instant
+_Use type:_ Instant  
 _Cooldown:_ 0.75s  
 _Ritual Crafting:_
 * **Cost:** 256
@@ -20,8 +20,8 @@ The Wand of Storms conjures a lightning strike at the block being looked at with
 
 # Arrow Barrage Wand
 _Use cost:_ 2  
-_Use type:_ Charged
-_Cooldown:_ 0.5s
+_Use type:_ Charged  
+_Cooldown:_ 0.5s  
 _Ritual Crafting:_
 * **Cost:** 54
 * **Power:** 21 OP
@@ -31,7 +31,7 @@ The Arrow Barrage Wand shoots 10 arrows with a randomized velocity and mild inac
 
 # Wand of NULL
 _Use cost:_ 0  
-_Use type:_ Passive
+_Use type:_ Passive  
 _Cooldown:_ 1s
 
 The Wand of NULL is a craftable magic item.
@@ -42,8 +42,8 @@ The Wand of NULL does nothing. Seriously, there's nothing to see here.
 
 # Air-jump Wand
 _Use cost:_ 1  
-_Use type:_ Instant
-_Cooldown:_ 0.25s
+_Use type:_ Instant  
+_Cooldown:_ 0.25s  
 _Ritual Crafting:_
 * **Cost:** 100
 * **Power:** 5 OP
@@ -53,8 +53,8 @@ The Air-jump Wand allows a user to "jump" in mid-air. The jump resets the user's
 
 # Wand of Fireballs
 _Use cost:_ 9  
-_Use type:_ Charged
-_Cooldown:_ 5s
+_Use type:_ Charged  
+_Cooldown:_ 5s  
 _Ritual Crafting:_
 * **Cost:** 495
 * **Power:** 57 OP + 29 NP
@@ -64,8 +64,8 @@ The Wand of Fireballs shoots a fireball roughly equivalent to a Ghast's in the d
 
 # Teleportation Wand
 _Use cost:_ 12  
-_Use type:_ Charged
-_Cooldown:_ 2.5s
+_Use type:_ Charged  
+_Cooldown:_ 2.5s  
 _Ritual Crafting:_
 * **Cost:** 495
 * **Power:** 61 OP
@@ -75,8 +75,8 @@ The Teleportation Wand transports the user to the first block within 100 blocks 
 
 # Wand of Location Recall
 _Use cost:_ 18  
-_Use type:_ Instant
-_Cooldown:_ 10s
+_Use type:_ Instant  
+_Cooldown:_ 10s  
 _Ritual Crafting:_
 * **Cost:** 990
 * **Power:** 50 OP + 10 np
@@ -85,6 +85,9 @@ _Ritual Crafting:_
 The Recall Wand brings the user back to a pre-specified place in the same dimension. On the first use, the recall position is set to the user's current position. Thereafter, when used, the wand instantly teleports the user to the recall spot. (Untested what the wand does with different dimension). Currently there is no way to reset the recall spot.
 
 # Manameter
+_Use cost:_ 0  
+_Use type:_ Block  
+_Cooldown:_ 0s  
 The Manameter is a craftable item used to measure the stored mana in a block, or the mana of the player holding it.
 
 // TODO picture of manameter recipe
