@@ -1,4 +1,4 @@
-#Ritual Circle
+# Ritual Circle
 
 The Ritual Circle is a craftable block key to unlocking many other items through Aurumancy.
 
@@ -6,10 +6,10 @@ The Ritual Circle is a craftable block key to unlocking many other items through
 
 Any stone blocks and glass blocks recognized by forge (using the forge:stone and forge:glass tags) is usable in the recipe.
 
-#Teleportation Circle
+# Teleportation Circle
 
-#Mana Fertilizer
+# Mana Fertilizer
 
-#Scrying Cube
+# Scrying Cube
 
-#Starlight Collector
+# Starlight Collector
