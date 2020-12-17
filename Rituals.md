@@ -10,4 +10,9 @@ See the Blocks or Items page for rituals that create blocks or items. Below is a
 
 ***
 
-(There are no additional rituals)
+# Gold Absorption
+* **Cost:** -81
+* **Power:** 1 OP
+* **Components:** Gold Block
+
+Trades a block of gold for it's equivalent amount of mana.
