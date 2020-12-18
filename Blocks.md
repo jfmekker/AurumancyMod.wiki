@@ -14,7 +14,7 @@ _Ritual Crafting:_
 
 Teleportation circles can be used to travel great distances instantly. The Teleportation Circle block needs to be combined with four Sea Lantern and four Glazed Terracotta (of matching color) blocks to become a proper teleportation circle. Place the Sea Lanterns directly adjacent to the Teleportation Circle block on the same Y-level. Place the Terracotta in the corners to form a 3x3 horizontal square. This forms a Teleportation Circle of the color of the provided Terracotta blocks.
 
-![A completed white Teleportation Circle](images/teleport_circle.PNG)
+![A completed white Teleportation Circle](./images/teleport_circle.png)
 
 Use the Teleportation Circle block to activate it. When activated, the using player will be transported to the matching color Teleportation Circle in the same dimension. If there are multiple, a random one is chosen among the valid matches.
 
@@ -28,7 +28,7 @@ _Ritual Crafting:_
 
 The Mana Fertilizer is used to speed up the growth of crops using mana. To be effective, mana must be stored (by using the block); up to 81 mana fits in the block. When filled, every 5 seconds the Mana Fertilizer will attempt to add growth to a random non-mature CropsBlock within 4 tiles.
 
-![An optimal Mana Fertilizer setup](./images/mf_setup.PNG)
+![An optimal Mana Fertilizer setup](./images/mf_setup.png)
 
 If it can't find a non-mature crop within range or if there is another Mana Fertilizer within range, nothing happens. Otherwise, the selected crop is grown (as if one bonemeal was applied) and there is a 25% chance that 1 mana is deducted from the Mana Fertilizer's pool.
 
@@ -40,7 +40,7 @@ _Ritual Crafting:_
 
 The Scrying Cube is a mid-late-game item that allows a player to enter spectator mode for a short time. When the block is used by a player with at least 18 mana, the player is turned to spectator mode for 60 seconds (and the mana is deducted). Only one player can use a scrying cube at a time.
 
-![Scrying Cube](./images/scry_cube.PNG)
+![Scrying Cube](./images/scry_cube.png)
 
 After the time is up (or when the cube is broken) the player will be returned to the previous gamemode and returned to the same spot if in the same dimension. Time is only counted when the player is logged into the server.
 
