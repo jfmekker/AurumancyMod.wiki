@@ -14,7 +14,7 @@ _Ritual Crafting:_
 
 Teleportation circles can be used to travel great distances instantly. The Teleportation Circle block needs to be combined with four Sea Lantern and four Glazed Terracotta (of matching color) blocks to become a proper teleportation circle. Place the Sea Lanterns directly adjacent to the Teleportation Circle block on the same Y-level. Place the Terracotta in the corners to form a 3x3 horizontal square. This forms a Teleportation Circle of the color of the provided Terracotta blocks.
 
-![A completed white Teleportation Circle](images/teleport_circle.PNG)
+![A completed white Teleportation Circle](./images/teleport_circle.PNG)
 
 Use the Teleportation Circle block to activate it. When activated, the using player will be transported to the matching color Teleportation Circle in the same dimension. If there are multiple, a random one is chosen among the valid matches.
 
