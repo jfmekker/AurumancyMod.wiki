@@ -2,7 +2,7 @@ The Ritual Circle block is the center piece of... well, Ritual Circles. A Ritual
 
 Each tier has these listed:
 * Base: The type of block the base of the tier should be constructed of.
-* Pillar: The type of block that marks the bottom of a pillar.
+* Pillar: The type of block that marks the bottom of a pillar. The location of the pillars do not matter.
 * Height: The height that each pillar must be.
 * Size: How large the tier must be (any larger will not count for or against).
 
