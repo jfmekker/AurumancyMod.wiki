@@ -28,7 +28,7 @@ _Ritual Crafting:_
 
 The Mana Fertilizer is used to speed up the growth of crops using mana. To be effective, mana must be stored (by using the block); up to 81 mana fits in the block. When filled, every 5 seconds the Mana Fertilizer will attempt to add growth to a random non-mature CropsBlock within 4 tiles.
 
-// TODO picture of mana fertilizer
+![An optimal Mana Fertilizer setup](./images/mf_setup.PNG)
 
 If it can't find a non-mature crop within range or if there is another Mana Fertilizer within range, nothing happens. Otherwise, the selected crop is grown (as if one bonemeal was applied) and there is a 25% chance that 1 mana is deducted from the Mana Fertilizer's pool.
 
@@ -40,7 +40,7 @@ _Ritual Crafting:_
 
 The Scrying Cube is a mid-late-game item that allows a player to enter spectator mode for a short time. When the block is used by a player with at least 18 mana, the player is turned to spectator mode for 60 seconds (and the mana is deducted). Only one player can use a scrying cube at a time.
 
-// TODO picture of a scrying cube
+![Scrying Cube](./images/ritual_circle.PNG)
 
 After the time is up (or when the cube is broken) the player will be returned to the previous gamemode and returned to the same spot if in the same dimension. Time is only counted when the player is logged into the server.
 
@@ -48,7 +48,5 @@ After the time is up (or when the cube is broken) the player will be returned to
 **Not obtainable in survival mode.**
 
 The Starlight Collector is an unfinished block that _currently_ produces one glowstone dust every 7.5 seconds. The dust is dropped as an item entity unless a hopper is placed below the collector.
-
-// TODO picture of starlight collector setup
 
 Future plans include adding a new "starlight dust" item, and changing the production to rely on height and open space.
