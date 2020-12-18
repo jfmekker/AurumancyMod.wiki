@@ -2,7 +2,7 @@
 
 The Ritual Circle is a craftable block key to unlocking many other items through Aurumancy.
 
-![Crafting a Ritual Circle Block](./images/ritual_circle.png)
+![Crafting a Ritual Circle Block](./images/ritual_circle.PNG)
 
 Any stone blocks and glass blocks recognized by forge (using the forge:stone and forge:glass tags) is usable in the recipe.
 
