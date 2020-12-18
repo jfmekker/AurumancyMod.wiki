@@ -22,6 +22,8 @@ As well, each tier shows a table of pillar materials and tops for different Circ
 |5 OP|-|Emerald Block|  
 |10 OP|Obsidian|Enchanting Table|  
 
+![Example basic Ritual Circle](./images/ritual_circle_1.png)
+
 ### Nether Tier
 **Base:** Nether Bricks  
 **Pillar:** Soul Sand  
@@ -49,3 +51,5 @@ As well, each tier shows a table of pillar materials and tops for different Circ
 |2 EP|Purpur Pillar|End Rod|  
 |5 EP|-|Shulker Box|  
 |10 EP|Shulker Box|Dragon Head|  
+
+![Example fully upgraded Ritual Circle](./images/ritual_circle_2.png)
