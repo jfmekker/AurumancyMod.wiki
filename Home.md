@@ -7,3 +7,5 @@ The two primary mechanics are Magic Items and Rituals.
 Rituals require you to create a Ritual Circle empowered by pillars of different materials. It consumes items and some mana and produces some effect. This is how must Magic Items are created in-game.
 
 Magic items all have unique effects and each have their own point cost.
+
+// Test
