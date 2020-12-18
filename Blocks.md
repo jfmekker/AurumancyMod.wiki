@@ -40,7 +40,7 @@ _Ritual Crafting:_
 
 The Scrying Cube is a mid-late-game item that allows a player to enter spectator mode for a short time. When the block is used by a player with at least 18 mana, the player is turned to spectator mode for 60 seconds (and the mana is deducted). Only one player can use a scrying cube at a time.
 
-![Scrying Cube](./images/ritual_circle.PNG)
+![Scrying Cube](./images/scry_cube.PNG)
 
 After the time is up (or when the cube is broken) the player will be returned to the previous gamemode and returned to the same spot if in the same dimension. Time is only counted when the player is logged into the server.
 
