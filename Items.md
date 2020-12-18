@@ -16,7 +16,7 @@ _Ritual Crafting:_
 * **Power:** 30 OP
 * **Components:** Stick, Iron bars x 4, Phantom Membrane
 
-![](./images/storm_wand.PNG)
+![](./images/storm_wand.png)
 
 The Wand of Storms conjures a lightning strike at the block being looked at within 100 blocks.
 
