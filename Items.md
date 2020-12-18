@@ -102,6 +102,6 @@ _Use type:_ Block
 _Cooldown:_ 0s  
 The Manameter is a craftable item used to measure the stored mana in a block, or the mana of the player holding it.
 
-![](./images/mana_meter.png)
+![](./images/mana_meter.PNG)
 
 When used on a block, the Manameter tells the player how much mana is stored in the block. If the block does not have the stored_mana property, it instead tells the player how much mana they have in total.
