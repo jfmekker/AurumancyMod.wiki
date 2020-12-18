@@ -2,7 +2,7 @@
 
 The Ritual Circle is a craftable block key to unlocking many other items through Aurumancy.
 
-![Crafting a Ritual Circle Block](./images/ritual_circle.PNG)
+![Crafting a Ritual Circle Block](./images/ritual_circle.png)
 
 Any stone blocks and glass blocks recognized by forge (using the forge:stone and forge:glass tags) is usable in the recipe.
 
@@ -28,7 +28,7 @@ _Ritual Crafting:_
 
 The Mana Fertilizer is used to speed up the growth of crops using mana. To be effective, mana must be stored (by using the block); up to 81 mana fits in the block. When filled, every 5 seconds the Mana Fertilizer will attempt to add growth to a random non-mature CropsBlock within 4 tiles.
 
-![An optimal Mana Fertilizer setup](./images/mf_setup.PNG)
+![An optimal Mana Fertilizer setup](./images/mf_setup.png)
 
 If it can't find a non-mature crop within range or if there is another Mana Fertilizer within range, nothing happens. Otherwise, the selected crop is grown (as if one bonemeal was applied) and there is a 25% chance that 1 mana is deducted from the Mana Fertilizer's pool.
 
@@ -40,7 +40,7 @@ _Ritual Crafting:_
 
 The Scrying Cube is a mid-late-game item that allows a player to enter spectator mode for a short time. When the block is used by a player with at least 18 mana, the player is turned to spectator mode for 60 seconds (and the mana is deducted). Only one player can use a scrying cube at a time.
 
-![Scrying Cube](./images/scry_cube.PNG)
+![Scrying Cube](./images/scry_cube.png)
 
 After the time is up (or when the cube is broken) the player will be returned to the previous gamemode and returned to the same spot if in the same dimension. Time is only counted when the player is logged into the server.
 
