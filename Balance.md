@@ -1,4 +1,4 @@
-## Balance Principles:
+## Balance Principles
 Aurumancy tries to balance itself with Vanilla as seamlessly as possible. This revolves around three core ideals:
 
 1. **Linear progression**
